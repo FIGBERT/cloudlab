@@ -40,7 +40,3 @@ services:
     restart: always
     volumes:
       - ../services/bitwarden:/data
-    environment:
-      - DOMAIN=https://vault.figbert.com
-      - SHOW_PASSWORD_HINT=false
-      - ADMIN_TOKEN=${VAULT_ADMIN_TOKEN}
