@@ -46,3 +46,16 @@ services:
       - 22000:22000/tcp
       - 22000:22000/udp
       - 21027:21027/udp
+
+  # ATPROTO PDS
+  pds:
+    image: registry.cove.town/tranquil.farm/tranquil-pds:latest
+    restart: always
+    environment:
+      - JWT_SECRET=${PDS_JWT_SECRET}
+      - DPOP_SECRET=${PDS_DPOP_SECRET}
+      - MASTER_KEY=${PDS_MASTER_KEY}
+    volumes:
+      - ../services/pds/config.toml:/etc/tranquil-pds/config.toml:ro
+      - ../services/pds/store:/var/lib/tranquil-pds/store
+      - ../services/pds/blobs:/var/lib/tranquil-pds/blobs

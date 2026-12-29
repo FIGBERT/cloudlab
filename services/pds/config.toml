@@ -1,0 +1,6 @@
+[server]
+hostname = "pds.figbert.com"
+enable_caddy_on_demand_tls = false
+disable_account_verification_gate = true
+[storage]
+repo_backend = "tranquil-store"

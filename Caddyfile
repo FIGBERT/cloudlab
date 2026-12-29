@@ -30,6 +30,9 @@ live.figbert.com {
 sync.figbert.com {
 	reverse_proxy syncthing:8384
 }
+pds.figbert.com {
+	reverse_proxy pds:3000
+}
 
 # Projects
 ## Live

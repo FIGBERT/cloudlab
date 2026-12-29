@@ -14,3 +14,5 @@ services/email/**
 # Same but for other services
 services/radicale/collections/
 services/rspamd/data/
+services/pds/store
+services/pds/blobs
