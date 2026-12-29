@@ -59,3 +59,12 @@ services:
       - ../services/pds/config.toml:/etc/tranquil-pds/config.toml:ro
       - ../services/pds/store:/var/lib/tranquil-pds/store
       - ../services/pds/blobs:/var/lib/tranquil-pds/blobs
+
+  # TANGLED KNOT
+  knot:
+    image: atcr.io/tangled.org/knot:latest
+    restart: always
+    environment:
+      - MASTER_KEY=${KNOT_MASTER_KEY}
+    volumes:
+      - ../services/knot:/data

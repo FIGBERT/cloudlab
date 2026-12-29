@@ -1,0 +1,28 @@
+[server]
+hostname = "knot.figbert.com"
+admins = ["did:plc:dnuivb7f7qqfifvozolpdqzz"]
+ssh_host_key_file = "/data/ssh_host_key"
+
+[repo]
+scan_path = "/data/repos"
+
+[secrets]
+sealed_key_file = "/data/sealed-keys"
+master_key_env = "MASTER_KEY"
+
+[atproto]
+plc_directory = "https://plc.directory"
+
+[lfs]
+store_path = "/data/lfs"
+
+[contact]
+email = "figbert@figbert.com"
+
+[messages]
+[messages.fetch]
+motd = ["If you will it, it is no dream.", "Hack the planet."]
+[messages.ssh]
+greeting = ["Greetings {user}! You're authenticated to {knot}.", "I don't know how you got here.", "Use Smart HTTP instead."]
+greeting_unknown = ["Greetings choom! This is {knot}.", "I don't know how you got here.", "Use Smart HTTP instead."]
+shutting_down = "knot: taking server offline"

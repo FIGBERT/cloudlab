@@ -16,3 +16,5 @@ services/radicale/collections/
 services/rspamd/data/
 services/pds/store
 services/pds/blobs
+services/knot/repos
+services/knot/lfs

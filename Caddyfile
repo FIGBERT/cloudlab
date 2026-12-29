@@ -33,6 +33,9 @@ sync.figbert.com {
 pds.figbert.com {
 	reverse_proxy pds:3000
 }
+knot.figbert.com {
+	reverse_proxy knot:5555
+}
 
 # Projects
 ## Live
