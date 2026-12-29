@@ -15,6 +15,7 @@ services:
     environment:
       - POSTGRES_USER=miniflux
       - POSTGRES_PASSWORD=${MINIFLUX_DB_PASSWORD}
+      - PGUSER=miniflux
     volumes:
       - ../services/miniflux:/var/lib/postgresql/data
 
